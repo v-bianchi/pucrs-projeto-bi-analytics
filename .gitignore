@@ -1,0 +1,7 @@
+.DS_Store
+.venv
+.env
+data
+unused_data
+climate_weekly.csv
+*.log
