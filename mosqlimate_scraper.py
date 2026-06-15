@@ -38,8 +38,7 @@ LOG_FILENAME = "mosqlimate_scraper.log"
 BRAZILIAN_UFS = [ args.uf ] if args.uf else [
     'SC', 'SP', 'RS', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 
     'MT', 'MS', 'TO', 'PA', 'PB', 'AC', 'PE', 'PI', 'RJ',
-    'AM', 'RO', 'RR', 'AL', 'AP', 'SE', 'MG', 'RN',
-    # 'PR',
+    'AM', 'RO', 'RR', 'AL', 'AP', 'SE', 'MG', 'RN', 'PR',
 ]
 
 # CSV columns (based on API response fields)
@@ -109,7 +108,8 @@ def log_completed_uf(uf: str, total_pages: Optional[int] = None) -> None:
     log_entry = f"[{timestamp}] Success: finished scraping data for {uf}."
     if total_pages:
         log_entry += f" Total pages: {total_pages}"
-    
+    log_entry += "\n"
+
     try:
         with open(LOG_FILENAME, mode='a', encoding='utf-8') as log_file:
             log_file.write(log_entry)
