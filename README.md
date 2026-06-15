@@ -1,0 +1,1 @@
+Este projeto foi desenvolvido para a discilpina de Projeto em Business Intelligence e Analytics, do curso superior em Banco de Dados da Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS).
