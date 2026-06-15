@@ -1,6 +1,6 @@
 # Insights sobre a dengue no Paraná
 
-**Este projeto foi desenvolvido para a discilpina de Projeto em Business Intelligence e Analytics, do curso superior em Banco de Dados da Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS).**
+**Este projeto foi desenvolvido para a discilpina de Projeto em Business Intelligence e Analytics, do Curso Superior de Tecnologia em Banco de Dados da Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS).**
 
 ![Mapa dos municípios do Paraná](https://github.com/v-bianchi/pucrs-projeto-bi-analytics/blob/main/screenshots/map.jpg)
 
@@ -24,7 +24,7 @@ Abra o arquivo `Dengue.twbx` no Tableau.
 
 ## Fontes
 
-Os dados abertos foram coletados dass seguintes fontes:
+Os dados abertos foram coletados das seguintes fontes:
 
 - [Sinan/Dengue](https://dados.gov.br/dados/conjuntos-dados/arboviroses-dengue)
 - [API Mosqlimate de dados meteorológicos](https://api.mosqlimate.org/docs/datastore/GET/climate-weekly/)
